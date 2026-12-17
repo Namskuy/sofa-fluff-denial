@@ -193,3 +193,20 @@ polish, which is where this entry is strongest.
 - Anchor: `makefun anchor 84daf3c25ca6674e8e968954ae4e455b059423e2 round
   34858833` (init run in the empty bot dir before any file was written).
 - Antigravity: no verdict (429, see top). No Gemini/GLM/Dahl.
+
+
+## v2 — storybook image (2026-12-17, recovery run)
+
+Bismillah. v1 procedural ranked ~5,995/6,286 (outside top-10
+reward), so a resubmit cannot overwrite a reward position.
+G1 contract: editorial storybook gouache, warm window light from
+the left, teal sofa / cream wall, focal dog center, cape +
+zipper medallion, erupting stuffing. Three visual iterations
+viewed directly: (1) generated scene — one paw raised, tuft
+above head; (2) both front paws crossed, tuft moved to nose;
+(3) floating fluff tufts + tail motion blur, scene alive.
+Grayscale 160px thumbnail: dog/cape/sofa still separate by value.
+entry.png quantized 1024x1024, 650,069 bytes. Dimension beaten
+vs v1: craft + expressive charm + comedic clarity (split
+cushions, crossed paws, wider flowing cape — the exact v1
+weaknesses recorded). Antigravity 429, no verdict, honest.
